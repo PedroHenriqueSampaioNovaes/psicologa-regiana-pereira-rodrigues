@@ -18,9 +18,8 @@ export function ComoFunciona() {
           <PinIcon className="mt-1 size-6 shrink-0 text-accent" />
           <p>
             <strong className="font-semibold">Presencial.</strong> No
-            consultório da Avenida Paulista, em ambiente reservado e sigiloso.
-            Posicionado para oferecer maior conveniência e
-            praticidade aos nossos pacientes.
+            consultório da Avenida Paulista, perto do metrô Brigadeiro, em
+            ambiente reservado e sigiloso.
           </p>
         </div>
         <div className="flex items-start gap-4 rounded-2xl border border-line bg-white p-5">
@@ -54,13 +53,14 @@ export function ComoFunciona() {
       </ol>
 
       <p className="mt-6 max-w-3xl text-sm text-muted">
-        O sigilo profissional é garantido. A duração do processo varia de pessoa
-        para pessoa.
+        O sigilo é um dever da profissão, previsto no Código de Ética
+        Profissional do Psicólogo. A duração do processo varia de pessoa para
+        pessoa.
       </p>
 
       <div className="mt-8">
         <WhatsAppButton segment="paciente">
-          Agendar uma conversa
+          Combinar um horário pelo WhatsApp
         </WhatsAppButton>
       </div>
     </Section>

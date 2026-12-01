@@ -3,7 +3,6 @@ import { CheckIcon } from './Icons';
 import { Section, SectionHeading } from './Section';
 
 const qualifications = [
-  'Psicóloga, com mais de 11 anos de experiência na área comportamental',
   'Formação e atuação em Terapia Cognitivo-Comportamental (TCC), Análise do Comportamento (ABA) e Terapia Breve',
   'Pós-graduanda em Neurociência',
   'Vivência com neurodiversidade e Transtorno do Espectro Autista (TEA)',
@@ -29,21 +28,19 @@ export function Profissional() {
           <SectionHeading
             id="profissional"
             eyebrow="Apresentação"
-            title={`${site.name}, psicóloga em Av. Paulista - São Paulo`}
+            title={`${site.shortName}, psicóloga na Avenida Paulista`}
           />
 
           <p className="max-w-2xl text-lg">
-            {site.firstName} atua na área comportamental há mais de{' '}
-            {site.yearsExperience} anos. Sua prática clínica é fundamentada na
-            Terapia Cognitivo-Comportamental, na Análise do Comportamento e na
-            Terapia Breve. A vivência com neurodiversidade e TEA também orienta
-            seu trabalho com famílias e escolas.
+            Atuo na área comportamental há mais de {site.yearsExperience} anos,
+            com psicoterapia para jovens e adultos e orientação a famílias,
+            escolas e empresas.
           </p>
           <p className="mt-4 max-w-2xl text-lg">
-            No consultório, o trabalho começa pela escuta. Junto com cada
-            pessoa, são definidos objetivos e estratégias práticas, revistos ao
-            longo do processo. O atendimento é individual, presencial ou
-            on-line, e sigiloso.
+            O trabalho começa pela escuta. Junto com cada pessoa, defino
+            objetivos e estratégias práticas e reviso o caminho ao longo do
+            processo. O atendimento é individual, presencial ou on-line, e
+            sigiloso.
           </p>
 
           <ul className="mt-8 grid gap-3">

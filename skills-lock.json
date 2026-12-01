@@ -1,6 +1,13 @@
 {
   "version": 2,
   "skills": {
+    "copywriting": {
+      "source": "coreyhaines31/marketingskills",
+      "commit": "68882ca594fc09dccb6385118df4b06ded66a26e",
+      "sourceType": "github",
+      "skillPath": "skills/copywriting/SKILL.md",
+      "computedHash": "6b86be15d7e8397c27d339fbcbf72718854f96f096ca617889e45b5b8174c393"
+    },
     "cosmic": {
       "source": "cosmicjs/skills",
       "commit": "d3dd5e853cb740da8886426b1a8d72c72cefb28b",

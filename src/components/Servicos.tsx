@@ -21,7 +21,7 @@ export function Servicos() {
             Cognitivo-Comportamental, na Análise do Comportamento e na Terapia Breve.
           </p>
           <p className="mt-5 text-sm font-semibold tracking-[0.14em] text-muted uppercase">
-            Temas com os quais a psicóloga trabalha
+            Temas com os quais trabalho
           </p>
           <ul className="mt-3 grid gap-2.5">
             {therapyThemes.map((theme) => (
@@ -36,7 +36,7 @@ export function Servicos() {
           </p>
           <div className="mt-auto pt-7">
             <WhatsAppButton segment="paciente">
-              Agendar uma conversa
+              Combinar um horário pelo WhatsApp
             </WhatsAppButton>
           </div>
         </article>
@@ -44,13 +44,9 @@ export function Servicos() {
         <article className="flex flex-col rounded-3xl border border-line bg-white p-7 md:p-9">
           <h3 className="text-2xl font-semibold">Orientação parental</h3>
           <p className="mt-3 text-muted">
-            Apoio técnico e prático para pais e responsáveis, incluindo questões do
-            desenvolvimento e da neurodiversidade, como o TEA.
-          </p>
-          <p className="mt-5">
-            A orientação é voltada à família: ajuda a compreender comportamentos, organizar a
-            rotina e construir estratégias de apoio dentro de casa. Pode ser presencial ou
-            on-line.
+            Para pais e responsáveis que querem entender comportamentos, organizar a rotina e
+            construir estratégias de apoio em casa, incluindo questões do desenvolvimento e da
+            neurodiversidade, como o TEA. Pode ser presencial ou on-line.
           </p>
           <p className="mt-5 text-sm text-muted">
             A orientação parental não é diagnóstico e não substitui a avaliação de médicos e

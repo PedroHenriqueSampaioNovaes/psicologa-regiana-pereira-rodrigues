@@ -10,8 +10,8 @@ export function Contato() {
       <SectionHeading
         id="contato"
         eyebrow="Contato e localização"
-        title="Fale com a psicóloga"
-        lead="O primeiro contato é feito pelo WhatsApp. Se preferir, acompanhe também pelo Instagram."
+        title="Combine um horário"
+        lead="Envie uma mensagem para combinar dia, horário e se o atendimento será presencial ou on-line. Não é preciso contar o que você está sentindo."
       />
 
       <div className="grid items-start gap-10 lg:grid-cols-2 lg:gap-14">

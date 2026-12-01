@@ -4,7 +4,7 @@ import { Section, SectionHeading } from './Section';
 export function Abordagens() {
   return (
     <Section id="abordagens">
-      <SectionHeading id="abordagens" title="Abordagens de trabalho" />
+      <SectionHeading id="abordagens" title="Três abordagens, combinadas conforme cada pessoa" />
       <div className="grid gap-5 md:grid-cols-3">
         {approaches.map((item) => (
           <article key={item.name} className="rounded-2xl border border-line bg-white p-6">

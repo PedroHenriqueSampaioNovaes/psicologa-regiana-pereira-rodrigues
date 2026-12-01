@@ -38,8 +38,7 @@ export const site = {
   // Página
   url: 'https://regianarodrigues.psi.br',
   lang: 'pt-BR',
-  title:
-    'Psicóloga na Av. Paulista - SP | Terapia - Palestras Escolares - Análise Comportamental',
+  title: 'Psicóloga na Av. Paulista | Terapia presencial e on-line',
   description:
     'Psicoterapia presencial na Av. Paulista, em São Paulo, e on-line para jovens e adultos. Orientação a famílias e atuação em escolas e empresas. CRP 06/123456.',
   ogImage: '/og-image.png',
@@ -74,7 +73,7 @@ export const site = {
   // Mensagens pré-preenchidas do WhatsApp (R11: nunca pedem dados de saúde)
   whatsappMessages: {
     paciente:
-      'Olá, Regiana! Encontrei seu site e gostaria de agendar uma primeira conversa sobre atendimento psicológico.',
+      'Olá, Regiana! Encontrei seu site e gostaria de combinar um horário para começar o atendimento psicológico.',
     familia:
       'Olá, Regiana! Gostaria de saber mais sobre a orientação para famílias.',
     escola:
@@ -126,11 +125,11 @@ export const steps: Step[] = [
   },
   {
     title: 'Sessão de acolhimento',
-    text: 'No primeiro encontro, a psicóloga ouve você, entende o que motivou a busca e explica como a terapia funciona.',
+    text: 'No primeiro encontro, eu ouço você, entendo o que motivou a busca e explico como a terapia funciona.',
   },
   {
     title: 'Objetivos definidos em conjunto',
-    text: 'Juntos, vocês constroem os objetivos do trabalho e o plano de como chegar a eles, respeitando o seu ritmo.',
+    text: 'Juntos, construímos os objetivos do trabalho e o plano de como chegar a eles, respeitando o seu ritmo.',
   },
   {
     title: 'Sessões regulares',
@@ -146,7 +145,7 @@ export const faq: FaqItem[] = [
   {
     question: 'O atendimento é presencial ou on-line?',
     answer:
-      'Os dois. A psicoterapia pode ser presencial, no consultório da Avenida Paulista, ou on-line, por videochamada. A modalidade é combinada no primeiro contato, de acordo com a sua necessidade. Consultorias e palestras para escolas e empresas acontecem presencialmente, no local do cliente.',
+      'Os dois. Atendo presencialmente, no consultório da Avenida Paulista, ou on-line, por videochamada. A modalidade é combinada no primeiro contato, de acordo com a sua necessidade. Consultorias e palestras para escolas e empresas acontecem presencialmente, no local do cliente.',
   },
   {
     question: 'Como funciona o atendimento on-line?',
@@ -161,12 +160,17 @@ export const faq: FaqItem[] = [
   {
     question: 'Quais são os dias e horários de atendimento?',
     answer:
-      'O atendimento ocorre de segunda a sexta, das 8h às 18h, e aos sábados, das 8h às 14h. A disponibilidade de horários é combinada diretamente pelo WhatsApp.',
+      'Atendo de segunda a sexta, das 8h às 18h, e aos sábados, das 8h às 14h. Combinamos a disponibilidade de horários diretamente pelo WhatsApp.',
   },
   {
     question: 'Como agendo a primeira sessão?',
     answer:
-      'Basta tocar no botão de WhatsApp desta página e enviar a mensagem. A psicóloga responde, combina dia e horário e explica como será o primeiro encontro. Não é necessário descrever o que você está sentindo por mensagem.',
+      'Basta tocar no botão de WhatsApp desta página e enviar a mensagem. Eu respondo, combino dia e horário com você e explico como será o primeiro encontro. Não é necessário descrever o que você está sentindo por mensagem.',
+  },
+  {
+    question: 'Preciso saber o que quero trabalhar antes da primeira sessão?',
+    answer:
+      'Não. Na sessão de acolhimento, eu ouço você, entendo o que motivou a busca e explico como a terapia funciona.',
   },
   {
     question: 'A partir de que idade há atendimento?',
@@ -176,7 +180,7 @@ export const faq: FaqItem[] = [
   {
     question: 'Há atendimento de crianças?',
     answer:
-      'Não. A psicoterapia é para jovens a partir de 12 anos e adultos. Para famílias de crianças ou de jovens, existe a orientação parental, voltada aos pais e responsáveis.',
+      'Não. A psicoterapia é para jovens a partir de 12 anos e adultos. Para famílias de crianças ou de jovens, ofereço orientação parental, voltada aos pais e responsáveis.',
   },
   {
     question: 'Há atendimento por convênio?',
@@ -184,9 +188,24 @@ export const faq: FaqItem[] = [
       'Não há atendimento por convênio. Após cada sessão é emitido recibo, que pode ser usado para solicitar reembolso, conforme as regras do seu plano de saúde.',
   },
   {
-    question: 'O que são TCC, Análise do Comportamento (ABA) e Terapia Breve?',
+    question: 'O que é Terapia Cognitivo-Comportamental (TCC)?',
     answer:
-      'A TCC (Terapia Cognitivo-Comportamental) trabalha a relação entre pensamentos, emoções e comportamentos. A Análise do Comportamento estuda como a história de cada pessoa e o ambiente influenciam o que ela faz e sente; a ABA é a sua aplicação prática. A Terapia Breve tem foco em objetivos específicos e planejamento por etapas. Na prática, a psicóloga combina essas abordagens conforme cada pessoa.',
+      'A TCC trabalha a relação entre pensamentos, emoções e comportamentos, com estratégias práticas para o dia a dia.',
+  },
+  {
+    question: 'O que é Análise do Comportamento (ABA)?',
+    answer:
+      'A Análise do Comportamento estuda como a história de cada pessoa e o ambiente em que ela vive influenciam o que sente e faz. A ABA é a sua aplicação prática.',
+  },
+  {
+    question: 'O que é Terapia Breve?',
+    answer:
+      'A Terapia Breve organiza o processo em torno de objetivos específicos, com planejamento por etapas e revisões ao longo do caminho. Na prática, combino essas abordagens conforme cada pessoa.',
+  },
+  {
+    question: 'O psicólogo receita medicamentos?',
+    answer:
+      'Não. A prescrição de medicamentos é feita por médicos, como psiquiatras. Na psicoterapia, o trabalho é feito com escuta e estratégias práticas.',
   },
   {
     question: 'Quanto tempo dura a terapia?',

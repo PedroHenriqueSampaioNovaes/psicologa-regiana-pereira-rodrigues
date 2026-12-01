@@ -15,11 +15,13 @@ export function Hero() {
             tabIndex={-1}
             className="text-[1.85rem] font-semibold md:text-5xl md:leading-[1.12]"
           >
-            Psicóloga na Avenida Paulista: psicoterapia presencial e on-line para jovens e adultos
+            Psicóloga na Avenida Paulista: terapia presencial ou on-line, de segunda a sábado
           </h1>
           <p className="mt-4 max-w-xl text-base text-muted md:mt-5 md:text-lg">
-            Um espaço de escuta e cuidado em São Paulo, com atuação em Terapia
-            Cognitivo-Comportamental, Análise do Comportamento e Terapia Breve.
+            As sessões costumam durar cerca de 50 minutos e acontecem no meu
+            consultório, perto do metrô Brigadeiro, ou por videochamada.
+            Trabalho com Terapia Cognitivo-Comportamental, Análise do
+            Comportamento e Terapia Breve.
           </p>
 
           <div className="mt-7 flex flex-col gap-3 sm:flex-row">
@@ -33,6 +35,10 @@ export function Hero() {
               Como chegar
             </a>
           </div>
+          <p className="mt-3 max-w-xl text-sm text-muted">
+            Na primeira mensagem, basta combinar dia e horário. Não é preciso
+            contar o que você está sentindo.
+          </p>
 
           <ul className="mt-8 grid gap-3 text-[0.95rem] text-ink">
             <li className="flex items-start gap-3">
@@ -41,7 +47,7 @@ export function Hero() {
             </li>
             <li className="flex items-start gap-3">
               <ClockIcon className="mt-0.5 size-5 shrink-0 text-accent" />
-              <span>Atendimento presencial e on-line · A partir de 12 anos, com consentimento dos responsáveis</span>
+              <span>Jovens a partir de 12 anos, com consentimento dos responsáveis, e adultos</span>
             </li>
           </ul>
         </div>
