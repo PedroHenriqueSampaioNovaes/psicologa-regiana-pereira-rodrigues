@@ -12,14 +12,17 @@ export function Faq() {
         lead="Horários, agendamento, idade, sigilo e outras dúvidas comuns antes do primeiro contato."
       />
 
-      <div className="max-w-3xl divide-y divide-line rounded-2xl border border-line bg-white">
+      <div
+        data-reveal
+        className="max-w-3xl divide-y divide-line rounded-2xl border border-line bg-white"
+      >
         {faq.map((item) => (
           <details key={item.question} className="group">
             <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 text-left text-base font-semibold [&::-webkit-details-marker]:hidden">
               <span>{item.question}</span>
-              <PlusIcon className="size-5 shrink-0 text-accent transition-transform group-open:rotate-45" />
+              <PlusIcon className="size-5 shrink-0 text-accent transition-transform duration-200 ease-out-strong group-open:rotate-45" />
             </summary>
-            <p className="px-5 pb-5 text-muted">{item.answer}</p>
+            <p className="answer-enter px-5 pb-5 text-muted">{item.answer}</p>
           </details>
         ))}
       </div>

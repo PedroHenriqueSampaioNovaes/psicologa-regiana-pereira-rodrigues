@@ -21,7 +21,7 @@ export function WhatsAppButton({
   className = '',
 }: WhatsAppButtonProps) {
   const base =
-    'inline-flex min-h-12 items-center justify-center gap-2.5 rounded-full px-6 py-3 text-base font-semibold no-underline transition-colors';
+    'inline-flex min-h-12 items-center justify-center gap-2.5 rounded-full px-6 py-3 text-base font-semibold no-underline transition-[color,background-color,border-color,transform] duration-150 ease-out-strong active:scale-[0.97]';
   const styles =
     variant === 'solid'
       ? 'bg-accent text-white hover:bg-accent-dark'

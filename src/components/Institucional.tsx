@@ -12,11 +12,14 @@ export function Institucional() {
       />
 
       <div className="grid gap-6 md:grid-cols-2">
-        <article className="flex flex-col rounded-3xl border border-line bg-sand p-7 md:p-9">
+        <div
+          data-reveal
+          className="flex flex-col rounded-3xl border border-line bg-sand p-7 md:p-9"
+        >
           <h3 className="text-2xl font-semibold">Escolas</h3>
           <p className="mt-3 text-muted">
-            Consultoria e supervisão para equipes pedagógicas, com foco em manejo comportamental
-            e inclusão escolar.
+            Consultoria e supervisão para equipes pedagógicas, com foco em
+            manejo comportamental e inclusão escolar.
           </p>
           <ul className="mt-4 list-disc space-y-1.5 pl-5 text-ink marker:text-accent">
             <li>Apoio a coordenação e professores</li>
@@ -28,13 +31,16 @@ export function Institucional() {
               Falar sobre consultoria escolar
             </WhatsAppButton>
           </div>
-        </article>
+        </div>
 
-        <article className="flex flex-col rounded-3xl border border-line bg-sand p-7 md:p-9">
+        <div
+          data-reveal
+          className="flex flex-col rounded-3xl border border-line bg-sand p-7 md:p-9"
+        >
           <h3 className="text-2xl font-semibold">Empresas</h3>
           <p className="mt-3 text-muted">
-            Palestras, workshops e capacitações sobre comportamento humano, saúde mental,
-            neurociência e neurodiversidade.
+            Palestras, workshops e capacitações sobre comportamento humano,
+            saúde mental, neurociência e neurodiversidade.
           </p>
           <ul className="mt-4 list-disc space-y-1.5 pl-5 text-ink marker:text-accent">
             <li>Palestras para equipes e lideranças</li>
@@ -46,7 +52,7 @@ export function Institucional() {
               Falar sobre palestras e capacitações
             </WhatsAppButton>
           </div>
-        </article>
+        </div>
       </div>
     </Section>
   );

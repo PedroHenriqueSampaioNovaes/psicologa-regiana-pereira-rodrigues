@@ -14,7 +14,7 @@ export function ComoFunciona() {
       />
 
       <div className="mb-10 grid gap-4 md:grid-cols-2">
-        <div className="flex items-start gap-4 rounded-2xl border border-line bg-white p-5">
+        <div data-reveal className="flex items-start gap-4 rounded-2xl border border-line bg-white p-5">
           <PinIcon className="mt-1 size-6 shrink-0 text-accent" />
           <p>
             <strong className="font-semibold">Presencial.</strong> No
@@ -22,7 +22,7 @@ export function ComoFunciona() {
             ambiente reservado e sigiloso.
           </p>
         </div>
-        <div className="flex items-start gap-4 rounded-2xl border border-line bg-white p-5">
+        <div data-reveal className="flex items-start gap-4 rounded-2xl border border-line bg-white p-5">
           <VideoIcon className="mt-1 size-6 shrink-0 text-accent" />
           <p>
             <strong className="font-semibold">On-line.</strong> Por
@@ -36,6 +36,7 @@ export function ComoFunciona() {
         {steps.map((step, index) => (
           <li
             key={step.title}
+            data-reveal
             className="flex gap-4 rounded-2xl border border-line bg-white p-6"
           >
             <span
@@ -52,13 +53,13 @@ export function ComoFunciona() {
         ))}
       </ol>
 
-      <p className="mt-6 max-w-3xl text-sm text-muted">
+      <p data-reveal className="mt-6 max-w-3xl text-sm text-muted">
         O sigilo é um dever da profissão, previsto no Código de Ética
         Profissional do Psicólogo. A duração do processo varia de pessoa para
         pessoa.
       </p>
 
-      <div className="mt-8">
+      <div data-reveal className="mt-8">
         <WhatsAppButton segment="paciente">
           Combinar um horário pelo WhatsApp
         </WhatsAppButton>

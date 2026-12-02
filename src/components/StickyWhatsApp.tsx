@@ -18,12 +18,20 @@ export function StickyWhatsApp() {
     return () => observer.disconnect();
   }, []);
 
-  if (!passedHero) return null;
-
   return (
-    <div className="pointer-events-none fixed inset-x-0 bottom-0 z-50 flex justify-end p-3 md:p-5">
+    <div
+      inert={!passedHero}
+      className={`pointer-events-none fixed inset-x-0 bottom-0 z-50 flex justify-end p-3 transition-[opacity,transform] ease-out-strong motion-reduce:translate-y-0 md:p-5 ${
+        passedHero
+          ? 'translate-y-0 opacity-100 duration-300'
+          : 'translate-y-3 opacity-0 duration-200'
+      }`}
+    >
       <div className="pointer-events-auto">
-        <WhatsAppButton segment="paciente" className="shadow-lg shadow-black/15">
+        <WhatsAppButton
+          segment="paciente"
+          className="shadow-lg shadow-black/15"
+        >
           WhatsApp
         </WhatsAppButton>
       </div>

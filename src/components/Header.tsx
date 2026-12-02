@@ -26,7 +26,7 @@ export function Header() {
             <a
               key={item.href}
               href={item.href}
-              className="text-[0.95rem] font-medium text-ink no-underline hover:text-accent"
+              className="text-[0.95rem] font-medium text-ink no-underline transition-colors duration-150 hover:text-accent"
             >
               {item.label}
             </a>
@@ -45,7 +45,7 @@ export function Header() {
           </div>
           <button
             type="button"
-            className="inline-flex size-11 items-center justify-center rounded-full border border-line bg-white text-ink xl:hidden"
+            className="inline-flex size-11 items-center justify-center rounded-full border border-line bg-white text-ink transition-transform duration-150 ease-out-strong active:scale-[0.95] xl:hidden"
             aria-expanded={open}
             aria-controls="menu-mobile"
             onClick={() => setOpen((value) => !value)}
@@ -66,7 +66,7 @@ export function Header() {
         <nav
           id="menu-mobile"
           aria-label="Seções da página"
-          className="border-t border-line bg-paper xl:hidden"
+          className="menu-enter border-t border-line bg-paper xl:hidden"
         >
           <ul className="mx-auto max-w-6xl px-5 py-2 md:px-8">
             {site.nav.map((item) => (

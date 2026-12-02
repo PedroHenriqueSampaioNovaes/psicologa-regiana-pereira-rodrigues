@@ -25,7 +25,7 @@ interface SectionHeadingProps {
 
 export function SectionHeading({ id, eyebrow, title, lead }: SectionHeadingProps) {
   return (
-    <header className="mb-10 max-w-3xl md:mb-12">
+    <div data-reveal className="mb-10 max-w-3xl md:mb-12">
       {eyebrow && (
         <p className="mb-3 text-sm font-semibold tracking-[0.14em] text-accent uppercase">
           {eyebrow}
@@ -39,6 +39,6 @@ export function SectionHeading({ id, eyebrow, title, lead }: SectionHeadingProps
         {title}
       </h2>
       {lead && <p className="mt-4 text-lg text-muted">{lead}</p>}
-    </header>
+    </div>
   );
 }

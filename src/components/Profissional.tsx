@@ -12,7 +12,7 @@ export function Profissional() {
   return (
     <Section id="profissional" tone="sand">
       <div className="grid items-start gap-10 md:grid-cols-[320px_1fr] md:gap-14">
-        <div className="mx-auto w-full max-w-xs md:mx-0">
+        <div data-reveal className="mx-auto w-full max-w-xs md:mx-0">
           <img
             src="/psicologa-regiana-rodrigues.jpg"
             alt={`Retrato de ${site.name}`}
@@ -31,19 +31,19 @@ export function Profissional() {
             title={`${site.shortName}, psicóloga na Avenida Paulista`}
           />
 
-          <p className="max-w-2xl text-lg">
+          <p data-reveal className="max-w-2xl text-lg">
             Atuo na área comportamental há mais de {site.yearsExperience} anos,
             com psicoterapia para jovens e adultos e orientação a famílias,
             escolas e empresas.
           </p>
-          <p className="mt-4 max-w-2xl text-lg">
+          <p data-reveal className="mt-4 max-w-2xl text-lg">
             O trabalho começa pela escuta. Junto com cada pessoa, defino
             objetivos e estratégias práticas e reviso o caminho ao longo do
             processo. O atendimento é individual, presencial ou on-line, e
             sigiloso.
           </p>
 
-          <ul className="mt-8 grid gap-3">
+          <ul data-reveal className="mt-8 grid gap-3">
             {qualifications.map((item) => (
               <li key={item} className="flex items-start gap-3">
                 <CheckIcon className="mt-1 size-5 shrink-0 text-accent" />
@@ -52,7 +52,7 @@ export function Profissional() {
             ))}
           </ul>
 
-          <div className="mt-8 inline-block rounded-2xl border border-line bg-paper px-5 py-4">
+          <div data-reveal className="mt-8 inline-block rounded-2xl border border-line bg-paper px-5 py-4">
             <p className="text-sm font-semibold tracking-[0.14em] text-muted uppercase">
               Identificação profissional
             </p>

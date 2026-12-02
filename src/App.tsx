@@ -1,4 +1,5 @@
 import { useEffect } from 'react';
+import { useScrollReveal } from './lib/useScrollReveal';
 import { ComoFunciona } from './components/ComoFunciona';
 import { Contato } from './components/Contato';
 import { Abordagens } from './components/Abordagens';
@@ -34,6 +35,7 @@ function useAnchorFocus() {
 
 export default function App() {
   useAnchorFocus();
+  useScrollReveal();
 
   return (
     <>

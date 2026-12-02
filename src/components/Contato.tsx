@@ -15,7 +15,7 @@ export function Contato() {
       />
 
       <div className="grid items-start gap-10 lg:grid-cols-2 lg:gap-14">
-        <div>
+        <div data-reveal>
           <WhatsAppButton segment="paciente">
             Conversar pelo WhatsApp
           </WhatsAppButton>
@@ -63,7 +63,9 @@ export function Contato() {
           </ul>
         </div>
 
-        <MapEmbed />
+        <div data-reveal>
+          <MapEmbed />
+        </div>
       </div>
     </Section>
   );

@@ -14,7 +14,7 @@ export function Servicos() {
       />
 
       <div className="grid gap-6 md:grid-cols-2">
-        <article className="flex flex-col rounded-3xl border border-line bg-white p-7 md:p-9">
+        <div data-reveal className="flex flex-col rounded-3xl border border-line bg-white p-7 md:p-9">
           <h3 className="text-2xl font-semibold">Psicoterapia para jovens e adultos</h3>
           <p className="mt-3 text-muted">
             Atendimento individual, presencial ou on-line, a partir de 12 anos, com base na Terapia
@@ -39,9 +39,9 @@ export function Servicos() {
               Combinar um horário pelo WhatsApp
             </WhatsAppButton>
           </div>
-        </article>
+        </div>
 
-        <article className="flex flex-col rounded-3xl border border-line bg-white p-7 md:p-9">
+        <div data-reveal className="flex flex-col rounded-3xl border border-line bg-white p-7 md:p-9">
           <h3 className="text-2xl font-semibold">Orientação parental</h3>
           <p className="mt-3 text-muted">
             Para pais e responsáveis que querem entender comportamentos, organizar a rotina e
@@ -57,7 +57,7 @@ export function Servicos() {
               Conversar sobre orientação
             </WhatsAppButton>
           </div>
-        </article>
+        </div>
       </div>
     </Section>
   );
