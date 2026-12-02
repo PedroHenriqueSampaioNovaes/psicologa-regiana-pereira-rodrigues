@@ -17,6 +17,13 @@ export const Route = createFileRoute('/blog/$slug')({
     return post;
   },
   component: PostPage,
+  head: ({ loaderData }) => ({
+    meta: [
+      {
+        title: loaderData?.title + ' | Clínica Psicológica',
+      },
+    ],
+  }),
   notFoundComponent: () => {
     return (
       <>
